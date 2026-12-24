@@ -1,6 +1,6 @@
 # Mert Bıyık
 
-3rd-year Computer Engineering student at Dokuz Eylül University, İzmir. Focused on backend systems, data-intensive APIs, and observability. Open to Backend & Cloud internships.
+3rd-year Computer Engineering student at Dokuz Eylül University, İzmir. Focused on backend systems, data-intensive APIs, and observability. Open to internships.
 
 ## Selected Work
 
