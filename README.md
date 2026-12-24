@@ -1,6 +1,6 @@
 # Mert Bıyık
 
-I'm a third-year Computer Engineering student at Dokuz Eylül University in İzmir, Türkiye. I build Java backends with Spring Boot and I'm looking for a **backend engineering internship**.
+I'm a third-year Computer Engineering student at Dokuz Eylül University in İzmir, Türkiye. I build Java backends with Spring Boot and I'm looking for a **internship**.
 
 I'm especially interested in how systems keep data consistent when requests arrive at the same time or a service fails.
 
